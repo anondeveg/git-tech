@@ -1,0 +1,8 @@
+.env
+out*
+repos.txt
+*.html
+git-tech
+test
+\'
+\"

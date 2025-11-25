@@ -1,0 +1,29 @@
+# git-tech
+
+A C++ program that scrapes issues, issue comments, and pull requests, then feeds them into Gemini to generate a static site that serves as a blog summarizing all the information gathered.
+
+This project was made as part of my [learn-by-building](https://github.com/anondeveg/cpp-learning-projects) journey.
+It’s just a fun little project that is not going to be maintained by me anymore. Feel free to fork your own version.
+
+## Requirements
+1. pandoc
+2. C++ compiler
+3. https://gohugo.io/
+4. make
+5. https://github.com/libcpr/cpr
+
+You have to make a `.env` file with your GitHub API token and Gemini API token.
+
+You can change the number of issues pulled for each repo by changing the `LIMIT` variable in the `config.cpp` file.
+You can also change the prompt sent to Gemini by editing the `SystemPrompt.txt` file.
+
+## Build and run
+```
+git clone https://github.com/anondeveg/git-tech
+```
+
+To build and run the webserver:
+```
+make serve
+```
+
